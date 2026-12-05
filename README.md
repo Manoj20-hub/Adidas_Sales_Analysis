@@ -34,4 +34,4 @@ The goal is to understand sales trends, evaluate business performance, and ident
 To transform sales data into meaningful business insights and build an interactive dashboard that helps understand sales performance and business trends.
 
 # Snapshot of the dashboard
-![Dashboard](
+![Dashboard](https://github.com/Manoj20-hub/Adidas_Sales_Analysis/blob/main/Snapshot%20of%20the%20Dashboard.png)
